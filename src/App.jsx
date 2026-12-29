@@ -501,7 +501,7 @@ export default function App() {
             <div className="chapter-kicker">03 — In the field</div>
             <div>
               <h2>{splitWords("Rooms with a clock.")}</h2>
-              <p className="lede">Participated in 10+ hackathons and datathons in general—here are 9 of the most notable ones, owning the models, the backend, and the product that leaves the room.</p>
+              <p className="lede">Participated in 10+ hackathons and datathons in general—here are {field.length} of the most notable ones, owning the models, the backend, and the product that leaves the room.</p>
             </div>
           </div>
           <FieldDeck field={field} />

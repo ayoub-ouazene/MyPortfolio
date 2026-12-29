@@ -1,3 +1,5 @@
+import safraLogo from '../assets/safra-mark.png'
+
 export const person = {
   name: 'Ayoub Ouazene',
   first: 'Ayoub',
@@ -39,6 +41,17 @@ export const films = [
   },
   {
     num: '02',
+    title: 'Safra',
+    kind: 'Mobile · Flutter & FastAPI',
+    logo: safraLogo,
+    line: 'Discover and organize group trips across Algeria — browse departures, book with companions, and check in with QR tickets.',
+    body: 'Cross-platform Flutter mobile app backed by FastAPI, PostgreSQL, Next.js web, and an admin dashboard. Supports EN/FR/AR (RTL), offline trip caching, Google Auth, Chargily payments, FCM push notifications, and QR check-in.',
+    href: 'https://github.com/ayoub-ouazene/Safra',
+    live: 'https://safra-travel-dz.vercel.app/',
+    tags: ['Flutter', 'Dart', 'FastAPI', 'PostgreSQL', 'Next.js'],
+  },
+  {
+    num: '03',
     title: 'Orchestra',
     kind: 'Multi-agent platform',
     line: 'Companies onboard their own operations. Requests land on the department agent that should answer them.',
@@ -48,7 +61,7 @@ export const films = [
     tags: ['Multi-agent', 'RAG', 'Policy', 'HITL'],
   },
   {
-    num: '03',
+    num: '04',
     title: 'Discover Algiers',
     kind: 'AI optimization · full-stack',
     line: 'Personalized Algiers travel itineraries solved with 7 metaheuristic and constraint-programming algorithms.',
@@ -58,7 +71,7 @@ export const films = [
     tags: ['FastAPI', 'React', 'PostgreSQL', 'Leaflet', 'CSP'],
   },
   {
-    num: '04',
+    num: '05',
     title: 'LubriStock',
     kind: 'LangGraph agent · inventory',
     line: 'Reads a vehicle, names the exact oil, gearbox fluid, and filter, then checks what is actually on the shelf.',
@@ -68,7 +81,7 @@ export const films = [
     tags: ['LangGraph', 'Tools', 'Search'],
   },
   {
-    num: '05',
+    num: '06',
     title: 'QuickHire',
     kind: 'Product · Algeria',
     line: 'Short missions, extras, seasonal contracts — a hiring desk for work that is not a permanent post.',
@@ -78,7 +91,7 @@ export const films = [
     tags: ['React', 'Express', 'PostgreSQL', 'Redis', 'Prisma'],
   },
   {
-    num: '06',
+    num: '07',
     title: 'DjisrUp',
     kind: 'Investment matching',
     line: 'Startups and investors in the same room, sorted by sector, risk, and actual interest.',
@@ -88,7 +101,7 @@ export const films = [
     tags: ['Next.js', 'FastAPI', 'PostgreSQL'],
   },
   {
-    num: '07',
+    num: '08',
     title: 'AgroFund',
     kind: '2nd · Algeria 2.0',
     line: 'Private capital for farms that banks do not reach.',
@@ -98,7 +111,7 @@ export const films = [
     tags: ['FastAPI', 'React', 'Prisma', 'Risk'],
   },
   {
-    num: '08',
+    num: '09',
     title: 'Bee-Set',
     kind: '72h · Djezzy',
     line: 'The nearest free parking bay, reserved before you arrive.',
@@ -108,7 +121,7 @@ export const films = [
     tags: ['Next.js', 'Express', 'PostGIS', 'OCR'],
   },
   {
-    num: '09',
+    num: '10',
     title: 'Skill Swap',
     kind: 'Knowledge exchange',
     line: 'People trade what they know. The system suggests the next useful thing to learn.',
@@ -118,7 +131,7 @@ export const films = [
     tags: ['FastAPI', 'RAG', 'OCR'],
   },
   {
-    num: '10',
+    num: '11',
     title: 'MediConnect',
     kind: 'Care network',
     line: 'Patients, doctors, nurses, and clinic desks on one schedule.',
@@ -130,6 +143,14 @@ export const films = [
 ]
 
 export const field = [
+  {
+    when: '2026',
+    title: 'HAICK Datathon · School of AI Algiers',
+    mark: '2nd Tech · 4th Overall',
+    category: 'Datathon',
+    podium: true,
+    detail: 'Membership inference across 3 pre-trained UNet models receiving autoencoder latents—predicting training-set membership from error signals and an auxiliary-data student model mimicking UNet behavior. Scored 2nd on the technical part (4 AI challenges) and 4th overall including the pitch.',
+  },
   {
     when: '2026',
     title: 'CIC Cybersecurity Datathon',
@@ -207,11 +228,11 @@ export const field = [
 export const kit = [
   {
     name: 'Languages',
-    items: ['Python', 'TypeScript', 'JavaScript', 'C / C++', 'Java', 'SQL'],
+    items: ['Python', 'TypeScript', 'JavaScript', 'Dart', 'C / C++', 'Java', 'SQL'],
   },
   {
-    name: 'Web & APIs',
-    items: ['FastAPI', 'Express.js', 'Node.js', 'Next.js', 'React', 'Django', 'Flask', 'Tailwind CSS', 'REST & GraphQL'],
+    name: 'Web, Mobile & APIs',
+    items: ['Mobile Development', 'Flutter', 'FastAPI', 'Express.js', 'Node.js', 'Next.js', 'React', 'Django', 'Flask', 'Tailwind CSS', 'REST & GraphQL'],
   },
   {
     name: 'Databases & Cache',

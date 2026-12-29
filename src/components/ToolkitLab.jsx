@@ -18,6 +18,11 @@ const SKILL_META = {
     links: ["React", "Node.js", "Express.js", "Next.js"],
     usedIn: ["QuickHire", "MediConnect", "Bee-Set"],
   },
+  Dart: {
+    role: "Type-safe language powering cross-platform Flutter mobile applications.",
+    links: ["Flutter", "Mobile Development", "FastAPI"],
+    usedIn: ["Safra"],
+  },
   "C / C++": {
     role: "Systems programming, desktop software (Qt) & native edge inference runtimes.",
     links: ["llama.cpp", "Linux", "SQLite"],
@@ -34,11 +39,21 @@ const SKILL_META = {
     usedIn: ["QuickHire", "Bee-Set", "Discover Algiers"],
   },
 
-  // Web & APIs
+  // Web, Mobile & APIs
+  "Mobile Development": {
+    role: "Cross-platform mobile apps with offline caching, push notifications, QR scanning & RTL support.",
+    links: ["Flutter", "Dart", "FastAPI", "PostgreSQL"],
+    usedIn: ["Safra"],
+  },
+  Flutter: {
+    role: "Cross-platform Android/iOS mobile engineering with native integrations and smooth UI.",
+    links: ["Dart", "Mobile Development", "FastAPI", "PostgreSQL"],
+    usedIn: ["Safra"],
+  },
   FastAPI: {
-    role: "High-throughput async Python APIs serving ML models, RAG pipelines & solvers.",
+    role: "High-throughput async Python APIs serving ML models, mobile apps, RAG pipelines & solvers.",
     links: ["Python", "PostgreSQL", "Docker", "RAG"],
-    usedIn: ["Kifi", "Discover Algiers", "DjisrUp", "AgroFund"],
+    usedIn: ["Safra", "Kifi", "Discover Algiers", "DjisrUp", "AgroFund"],
   },
   "Express.js": {
     role: "REST & real-time Node.js backends for job markets, auth, and payment integrations.",

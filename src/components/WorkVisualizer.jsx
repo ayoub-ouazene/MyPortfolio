@@ -135,7 +135,13 @@ export default function WorkVisualizer({ project, index, reduce }) {
         <i className="live-dot" /> SIGNAL // {project.num}
       </span>
       <span className="visual-code">{project.tags.slice(0, 3).join(" / ")}</span>
-      <strong>{project.num}</strong>
+      {project.logo ? (
+        <div className="visual-logo-wrap">
+          <img className="visual-logo" src={project.logo} alt={`${project.title} logo`} />
+        </div>
+      ) : (
+        <strong>{project.num}</strong>
+      )}
     </div>
   )
 }

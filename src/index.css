@@ -596,6 +596,8 @@ body.hovering .cursor-ring { width: 54px; height: 54px; margin: -27px; backgroun
 .project-visual::before,.project-visual::after { content: ""; position: absolute; inset: 13%; border: 1px solid rgba(112,246,210,.16); border-radius: 50%; transform: rotate(35deg) scaleY(.55); pointer-events: none; }
 .project-visual::after { inset: 4%; transform: rotate(-38deg) scaleY(.55); border-style: dashed; }
 .project-visual strong { position: relative; z-index: 2; color: transparent; -webkit-text-stroke: 1px rgba(112,246,210,.65); font-size: clamp(5rem,12vw,10rem); font-weight: 600; letter-spacing: -.1em; }
+.visual-logo-wrap { position: relative; z-index: 2; display: grid; place-items: center; padding: 1.4rem 1.8rem; border-radius: 18px; border: 1px solid rgba(112,246,210,.28); background: rgba(6,16,13,.62); backdrop-filter: blur(8px); box-shadow: 0 12px 36px rgba(0,0,0,.35); }
+.visual-logo { width: clamp(110px, 16vw, 175px); height: auto; object-fit: contain; display: block; filter: drop-shadow(0 0 18px rgba(112,246,210,.18)); }
 .visual-orbit { position: absolute; z-index: 1; width: 7px; height: 7px; border-radius: 50%; background: var(--ember); box-shadow: 0 0 18px var(--ember); animation: orbit 8s linear infinite; }
 .visual-orbit-a { top: 20%; left: 25%; }
 .visual-orbit-b { right: 16%; bottom: 20%; width: 4px; height: 4px; animation-direction: reverse; }
